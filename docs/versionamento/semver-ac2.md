@@ -5,7 +5,7 @@
 **Repositório:** https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra  
 **Origem da evidência:** histórico real de commits e referências verificadas no GitHub. As contagens abaixo distinguem o retrato de 24/10 do estado posterior às correções do checkout.
 
-**Estado atualizado em 26/10/2026:** oito tags publicadas (`v0.1.0` a `v0.6.0`, incluindo `v0.4.1`, e `v1.0.0`). A `v1.0.0` é a versão acadêmica estável aprovada e aponta para o commit `8c18e9a0762d68a421863c330c170b6747e07195`. Dois commits posteriores modificaram somente `carrinho.html` e `js/checkout.js`: `5a8e5e505afa678fe98beb5e022581031303e774` e `42f51695190f665a704884a331a6fe341b19a9d4`. Há **79 commits** na `main` na data desta verificação, antes dos commits documentais desta rodada. Não modificar `v1.0.0`. A tag anotada **`v1.0.1` foi publicada pelo grupo em 26/10/2026 (horário de São Paulo; 27/10/2026 UTC)**, no commit `c63c2353b2995512c517c74a507fda9c1c182c29`, após a aprovação acadêmica do escopo. A tag não substitui evidências de homologação integrada.
+**Estado histórico de 26/10/2026, antes da publicação de `v1.0.1`:** oito tags publicadas (`v0.1.0` a `v0.6.0`, incluindo `v0.4.1`, e `v1.0.0`). A `v1.0.0` é a versão acadêmica estável aprovada e aponta para o commit `8c18e9a0762d68a421863c330c170b6747e07195`. Dois commits posteriores modificaram somente `carrinho.html` e `js/checkout.js`: `5a8e5e505afa678fe98beb5e022581031303e774` e `42f51695190f665a704884a331a6fe341b19a9d4`. Há **79 commits** na `main` na data desta verificação, antes dos commits documentais desta rodada. Não modificar `v1.0.0`. A tag anotada **`v1.0.1` foi publicada pelo grupo em 26/10/2026 (horário de São Paulo; 27/10/2026 UTC)**, no commit `c63c2353b2995512c517c74a507fda9c1c182c29`, após a aprovação acadêmica do escopo. A tag não substitui evidências de homologação integrada.
 
 
 ## Estado verificado
@@ -76,7 +76,7 @@ A opção `--publicar` cria **tags anotadas** e envia apenas as referências exp
 
 A entrega estável da AC2 foi aprovada e publicada no commit `8c18e9a0762d68a421863c330c170b6747e07195`. A referência anotada `v1.0.0` permanece imutável e não inclui as correções posteriores da `main`.
 
-**Correção compatível pós-AC2 (candidata a `v1.0.1`):**
+**Correção compatível pós-AC2 (planejamento histórico anterior à publicação de `v1.0.1`):**
 
 - `5a8e5e5`: teclado numérico para número do imóvel e troco obrigatório quando dinheiro é selecionado.
 - `42f5169`: validação de nome e endereço e apresentação de valor informado/troco previsto na confirmação fictícia.
@@ -115,3 +115,7 @@ O marco anterior `v1.0.0` não foi alterado. A equipe aprovou o escopo acadêmic
 - [x] Tag anotada `v1.0.1` publicada e commit-alvo conferido.
 - [x] PowerPoint aprovado presente no commit da versão final.
 - [ ] Homologação integrada pós-correção no navegador, com evidências completas, ainda não registrada.
+
+## Consolidação documental — 06/12/2026
+
+A comparação direta `v1.0.1...main`, antes das mudanças de encerramento, confirmou o commit-alvo `c63c2353b2995512c517c74a507fda9c1c182c29` e dois commits posteriores: `fcbb0c6` (registro documental da tag) e `6b85a8c` (ajuste visual do botão Nossa História). A tag já existe: as instruções históricas de criação acima estão superadas e não devem ser executadas. Nove tags são registradas no histórico (sete retrospectivas e duas estáveis); nesta revisão foram confirmados diretamente os destinos de `v1.0.0` e `v1.0.1`. A homologação integrada permanece sem evidência completa. Consulte o [registro de encerramento](../gestao/encerramento-academico.md).

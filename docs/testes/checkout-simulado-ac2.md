@@ -62,3 +62,7 @@ Página Carrinho e checkout contribuem para funcionamento, acessibilidade, respo
 Na branch `main`, os commits `5a8e5e5` e `42f5169` acrescentaram validações de nome, rua, bairro e número do imóvel (somente dígitos positivos), preservando nomes reais de ruas e bairros que contenham números. A confirmação em dinheiro passou a exigir um valor de referência e a mostrar `Troco para` e `Troco previsto`. Não houve integração real de pagamento.
 
 **Verificação pendente:** executar os cenários de aceitação completos na Vercel com dinheiro exato, insuficiente e superior ao total, campos inválidos, retirada sem endereço e demais modalidades, em mobile e desktop. Até então, não declarar homologação ponta a ponta nem criar `v1.0.1`.
+
+## Situação no encerramento acadêmico — 06/12/2026
+
+A tag `v1.0.1` já foi publicada e aponta para `c63c2353b2995512c517c74a507fda9c1c182c29`. A recomendação anterior de aguardar antes de criá-la é histórica, não uma instrução vigente. A publicação da tag e a conclusão acadêmica não substituem os testes integrados pendentes; os checklists originais permanecem como registro de evidências e roteiro para eventual retomada.

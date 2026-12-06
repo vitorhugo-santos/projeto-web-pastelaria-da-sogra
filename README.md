@@ -4,6 +4,21 @@ Website acadêmico desenvolvido para a disciplina de **Web Design**, com o objet
 
 > **Aviso importante:** este é um projeto educacional, sem vínculo oficial com a Pastelaria da Sogra. O cardápio, os preços e o carrinho têm finalidade demonstrativa. O site não registra pedidos reais nem processa pagamentos. Para realizar compras, utilize o iFood ou os canais próprios da empresa.
 
+## Situação do projeto
+
+**Ciclo acadêmico concluído — 06/12/2026. Desenvolvimento ativo encerrado; evolução futura possível.**
+
+Projeto coletivo de cinco estudantes da Facens, na disciplina de Web Design. Resultados informados por um integrante da equipe em 06/12/2026:
+
+| Avaliação | Nota |
+| --- | ---: |
+| Apresentação e mostra do projeto | 10/10 |
+| Relatório final (AF) | 9/10 |
+
+As notas são resultados acadêmicos relatados pela equipe, não certificação de homologação técnica ou comercial.
+
+[Site demonstrativo na Vercel](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html) · [Planejamento no Trello](https://trello.com/b/rBHFUDul/projeto-web-design) · [Registro de encerramento](docs/gestao/encerramento-academico.md)
+
 ## Páginas e funcionalidades
 
 | Página | Arquivo | Recursos |
@@ -80,20 +95,18 @@ O acesso ao **iFood** é independente do carrinho demonstrativo; os itens escolh
 
 ## Equipe
 
-| Integrante | RA |
-| --- | --- |
-| Vitor Hugo Rosario dos Santos | 190508 |
-| Davi de Oliveira Silva | 263232 |
-| Matheus Giachetti | 264921 |
-| Gabriel Martins Antunes | 264099 |
-| Gabriel Martins Antunes | 263648 |
+- Vitor Hugo Rosario dos Santos
+- Davi de Oliveira Silva
+- Matheus Giachetti
+- Gabriel Martins Antunes
+- Gabriel Martins Antunes (segundo integrante homônimo)
 
-**Observação:** os dois últimos integrantes são pessoas diferentes que possuem o mesmo nome. Cada um está identificado pelo seu respectivo RA.
+Os dois integrantes chamados Gabriel Martins Antunes são pessoas distintas. Os registros acadêmicos de identificação devem ser mantidos na documentação institucional, não neste resumo público.
 
 ## Planejamento e entregas
 
 - **AC2 — apresentação:** 27/10/2026.
-- **AF — relatório final:** 23/11/2026.
+- **AF — relatório final:** concluído e avaliado (nota 9/10, informada pela equipe). A data efetiva da entrega deve ser conferida no registro institucional.
 - **GitHub:** [repositório do projeto](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra).
 - **Trello:** [quadro de desenvolvimento](https://trello.com/b/rBHFUDul/projeto-web-design).
 - **Vercel:** [site publicado](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html), conectado ao repositório GitHub.
@@ -111,9 +124,14 @@ O acesso ao **iFood** é independente do carrinho demonstrativo; os itens escolh
 
 Evidências: [mobile](docs/testes/lighthouse/home-lighthouse-mobile-2026-10-24.jpeg) e [desktop](docs/testes/lighthouse/home-lighthouse-desktop-2026-10-24.jpeg). São medições da **Home**, e as notas podem variar entre execuções; não representam automaticamente as outras páginas. Testes abrangentes de acessibilidade e alguns links externos continuam documentados como verificações complementares. Consulte o [checklist da AC2](docs/testes/checklist-ac2.md) e o [versionamento SemVer](docs/versionamento/semver-ac2.md).
 
-## Evolução após a versão AC2
+## Versionamento e manutenção
 
-A tag [\`v1.0.0\`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.0) preserva a entrega aprovada. A branch \`main\` recebeu duas correções posteriores no checkout, ainda pendentes de homologação completa em navegador antes de um possível marco \`v1.0.1\`. O roadmap comercial está no [Trello](https://trello.com/b/rBHFUDul/projeto-web-design); as funcionalidades futuras **não** integram a versão acadêmica. A apresentação AC2 aprovada retrata o estado anterior a essas correções.
+- [`v1.0.0`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.0): marco estável da AC2, commit `8c18e9a`.
+- [`v1.0.1`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.1): marco acadêmico publicado posteriormente, commit `c63c235`, com correções de checkout e apresentação aprovada. A homologação integrada completa pós-correções não está comprovada.
+- [`6b85a8c`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/commit/6b85a8c18015ca2beb0e4b4c64f5ac5e7c0b3fc2): estado da `main` anterior ao encerramento documental, com ajuste visual no botão Nossa História após a tag.
+- [PR #1](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/pull/1): comentários explicativos em `contato.html`, incorporados em 06/12/2026 sem alteração funcional identificada na revisão estática.
+
+As tags anteriores permanecem intactas. Não se presume que uma tag corresponda exatamente ao código exibido na avaliação final sem evidência do deploy utilizado. Consulte o [histórico de versões](CHANGELOG.md), as [orientações de retomada](CONTRIBUTING.md) e o [roadmap futuro](docs/gestao/roadmap-futuro-versao-comercial.md). Não há compromisso de manutenção ativa nem de implantação comercial.
 
 ## Uso acadêmico
 

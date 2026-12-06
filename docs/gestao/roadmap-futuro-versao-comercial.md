@@ -2,7 +2,7 @@
 
 **Situação:** planejamento posterior à versão acadêmica da AC2, revisado em 26/10/2026. **Nenhuma funcionalidade desta lista está implementada ou aprovada para uso comercial.** O site atual tem catálogo e checkout demonstrativos, sem backend, pedidos reais ou pagamentos reais.
 
-O Trello é o registro de execução: https://trello.com/b/rBHFUDul/projeto-web-design. O Product Backlog contém também a atividade do relatório final AF. O roadmap comercial é composto por **18 cartões**; os demais cartões concluídos do projeto acadêmico não devem ser contados como funcionalidades comerciais em produção.
+O Trello é o registro de execução: https://trello.com/b/rBHFUDul/projeto-web-design. Em 06/12/2026, o Product Backlog consultado continha exclusivamente os 18 cartões de evolução comercial. O roadmap comercial é composto por **18 cartões**; os demais cartões concluídos do projeto acadêmico não devem ser contados como funcionalidades comerciais em produção.
 
 ## Capacidades propostas
 
@@ -45,4 +45,6 @@ O Trello é o registro de execução: https://trello.com/b/rBHFUDul/projeto-web-
 
 ## Versão e apresentação
 
-A versão acadêmica aprovada é a tag `v1.0.0`. As correções posteriores de checkout estão na `main` e aguardam homologação integrada antes de um possível `v1.0.1`. Os slides da AC2 são um retrato da apresentação aprovada e não foram alterados devido ao roadmap.
+A tag `v1.0.0` preserva a entrega estável da AC2; `v1.0.1` já foi publicada com as correções posteriores de checkout. A homologação integrada completa segue sem evidência registrada. Os slides da AC2 permanecem como registro histórico.
+
+**Atualização de 06/12/2026:** ciclo acadêmico concluído. As 18 propostas permanecem não implementadas, sem prazo ou compromisso de execução. A retomada depende de novo escopo e aprovação da equipe; não constitui pendência de entrega acadêmica.
