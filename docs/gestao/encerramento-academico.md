@@ -6,12 +6,12 @@
 
 ## Resultados
 
-| Entrega | Resultado informado pela equipe em 06/12/2026 |
+| Entrega | Nota |
 | --- | --- |
 | Apresentação e mostra do projeto | Nota 10/10 |
 | Relatório final (AF) | Nota 9/10 |
 
-O registro não substitui o boletim institucional. A data exata da entrega AF permanece a conferir no registro institucional. Em 06/12/2026, o integrante forneceu o PDF identificado como relatório final avaliado; uma cópia de 162 páginas com os registros acadêmicos numéricos removidos foi publicada em `docs/relatorio/`. A identidade binária da cópia preparada e do arquivo no GitHub foi conferida pelo SHA do blob Git. O original permanece preservado separadamente.
+A apresentação da AC2 ocorreu em 27/10/2026. O relatório final de 162 páginas está disponível em versão pública em `docs/relatorio/`; o original integra o acervo acadêmico da equipe.
 
 ## Escopo entregue
 
@@ -53,8 +53,17 @@ O quadro Trello continha 29 cartões em Done, 13 cartões AF ainda em Sprint Bac
 - Revisar exposição de RAs e demais dados pessoais nos documentos históricos e autorização de uso de marca e imagens. A retirada dos RAs do README atual não os elimina do histórico Git nem de outros arquivos.
 - Definir licença apenas após verificar autoria e direitos de terceiros com a equipe.
 
-## Retrospectiva preliminar
+## Retrospectiva
 
-Pontos fortes documentados: organização do escopo em seis páginas, versionamento, prototipação, métricas da Home e separação entre demonstração e operação comercial. Pontos de melhoria: conciliar versões de código e entregáveis, registrar evidências integradas de teste e manter o quadro atualizado até o encerramento. Esta síntese decorre dos registros consultados; não representa uma retrospectiva formal aprovada por todos os integrantes.
+**Pontos fortes:** organização do escopo, prototipação, versionamento, desempenho da Home e delimitação da arquitetura demonstrativa.
+
+**Aprendizados:** distribuir os commits e as entregas ao longo do cronograma, ampliar a cobertura de testes integrados e manter o backlog atualizado. A avaliação da AC2 também apontou a possibilidade de estudar uma integração de pedidos pelo WhatsApp em uma futura evolução, sujeita à definição de requisitos e autorização do estabelecimento.
+
+## Verificação de encerramento — 06/12/2026
+
+- Inspeção estática dos sete documentos HTML e dos caminhos locais referenciados no README, CHANGELOG e registro de encerramento: nenhum arquivo de destino ausente identificado na revisão do commit `099ebc8`.
+- Status Vercel do mesmo commit: sucesso.
+- Issues e pull requests abertas: nenhuma na consulta de encerramento.
+- Próximo marco: `v1.0.2`, destinado a preservar o estado final do ciclo acadêmico, sem alterar tags anteriores. A publicação será realizada após a verificação funcional final. O status do deploy e a inspeção estática não substituem testes em navegador.
 
 A retomada exige novo escopo, responsáveis, critérios de aceitação e revisão de riscos. As propostas comerciais não integram o escopo concluído.

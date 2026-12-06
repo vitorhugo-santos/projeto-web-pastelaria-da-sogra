@@ -2,14 +2,17 @@
 
 Registro retrospectivo, consolidado em 06/12/2026 a partir do [versionamento existente](docs/versionamento/semver-ac2.md) e da comparação de commits. Datas de publicação e evidências históricas permanecem no documento de origem.
 
-## Não versionado — encerramento acadêmico (06/12/2026)
+## v1.0.2 — encerramento acadêmico
 
-- Consolidação documental do ciclo concluído e registro das notas informadas pela equipe.
+Marco de encerramento preparado em 06/12/2026 para publicação após a verificação final.
+
+- Consolidação da documentação e dos resultados acadêmicos.
 - Publicação do [relatório final AF — versão pública](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf) em commit `93f0c3f`, com 162 páginas e remoção dos registros acadêmicos numéricos; original preservado separadamente.
 - Correção de divergências documentais sobre a tag `v1.0.1`.
 - Integração da [PR #1](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/pull/1): comentários explicativos da página Contato, autoria preservada.
 - Alterações anteriores à consolidação, posteriores a `v1.0.1`: registro da tag (`fcbb0c6`) e padronização visual do botão Nossa História (`6b85a8c`).
-- Não constitui nova versão funcional homologada.
+- Revisão do README, com apresentação, tecnologias, resultados e orientações de execução.
+- Versão de encerramento: ajuste visual e documentação, sem novas funcionalidades comerciais.
 
 ## [v1.0.1](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.1) — 26/10/2026 (horário de São Paulo)
 
