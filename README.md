@@ -1,52 +1,82 @@
-# Pastelaria da Sogra — Projeto de Web Design
+# Pastelaria da Sogra
 
-Website acadêmico desenvolvido para a disciplina de **Web Design**, com o objetivo de apresentar a Pastelaria da Sogra, divulgar um cardápio demonstrativo e oferecer uma experiência interativa e responsiva.
+Aplicação web responsiva desenvolvida na disciplina de **Web Design do curso de Engenharia da Computação — Centro Universitário Facens (2026)**.
 
-> **Aviso importante:** este é um projeto educacional, sem vínculo oficial com a Pastelaria da Sogra. O cardápio, os preços e o carrinho têm finalidade demonstrativa. O site não registra pedidos reais nem processa pagamentos. Para realizar compras, utilize o iFood ou os canais próprios da empresa.
+O projeto reúne a apresentação institucional da Pastelaria da Sogra, um cardápio interativo e um fluxo demonstrativo de pedidos. Da concepção da interface à publicação, aplicamos conhecimentos de desenvolvimento front-end, usabilidade, acessibilidade, gestão de projetos e versionamento de código.
 
-## Situação do projeto
+**Status:** projeto acadêmico concluído. Desenvolvimento ativo encerrado, com possibilidade de evolução futura.
 
-**Ciclo acadêmico concluído — 06/12/2026. Desenvolvimento ativo encerrado; evolução futura possível.**
+**[Acessar o site](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html)** · [Relatório final (PDF)](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf) · [Planejamento no Trello](https://trello.com/b/rBHFUDul/projeto-web-design)
 
-Projeto coletivo de cinco estudantes da Facens, na disciplina de Web Design. Resultados informados por um integrante da equipe em 06/12/2026:
+> Projeto exclusivamente acadêmico, sem vínculo comercial oficial com o estabelecimento. O catálogo e o checkout são demonstrativos: não há processamento de pagamentos nem envio de pedidos reais.
+
+## Resultados acadêmicos
 
 | Avaliação | Nota |
 | --- | ---: |
-| Apresentação e mostra do projeto | 10/10 |
-| Relatório final (AF) | 9/10 |
+| Apresentação e mostra do projeto | **10/10** |
+| Relatório final (AF) | **9/10** |
 
-As notas são resultados acadêmicos relatados pela equipe, não certificação de homologação técnica ou comercial.
+Concluímos o ciclo acadêmico com seis páginas principais, uma página de erro personalizada (404), 24 produtos no catálogo demonstrativo, 16 fotografias na galeria e um relatório técnico de 162 páginas.
 
-[Site demonstrativo na Vercel](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html) · [Planejamento no Trello](https://trello.com/b/rBHFUDul/projeto-web-design) · [Registro de encerramento](docs/gestao/encerramento-academico.md) · [Relatório final AF (PDF)](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf)
-
-## Páginas e funcionalidades
+## Funcionalidades
 
 | Página | Arquivo | Recursos |
 | --- | --- | --- |
 | Início | `index.html` | Apresentação, produtos em destaque, categorias, avaliações, galeria e localização |
-| Cardápio | `cardapio.html` | 24 produtos demonstrativos, pesquisa, filtros por categoria e adição ao carrinho |
-| Carrinho e checkout | `carrinho.html` | Quantidades, remoção de itens, total, armazenamento local e finalização simulada com validação de dados, modalidade, horário e pagamento fictício |
+| Cardápio | `cardapio.html` | Catálogo com 24 produtos, pesquisa, filtros por categoria e adição ao carrinho |
+| Carrinho | `carrinho.html` | Gerenciamento de itens, cálculo de valores e checkout demonstrativo |
 | Nossa História | `historia.html` | Apresentação institucional, fotografia e diferenciais |
-| Galeria | `galeria.html` | 16 fotografias reais, filtros e visualização ampliada |
+| Galeria | `galeria.html` | 16 fotografias, filtros e visualização ampliada |
 | Contato | `contato.html` | Endereço, horários, telefone, redes sociais, mapa e rota |
+| Página de erro | `404.html` | Tratamento de endereços inexistentes e retorno à página inicial |
 
-Outros recursos incluem navegação responsiva, menu mobile, indicador de funcionamento, contador e acesso rápido ao carrinho.
+A aplicação também oferece navegação responsiva, menu mobile, indicador de funcionamento, contador de itens no carrinho e acesso externo ao iFood. As fotografias da galeria foram selecionadas e otimizadas em WebP; o cardápio utiliza imagens ilustrativas.
 
-**Imagens:** a Galeria contém 16 fotografias reais selecionadas e otimizadas em WebP. O cardápio demonstrativo utiliza imagens ilustrativas; elas não representam necessariamente a apresentação exata dos produtos vendidos pela empresa.
+### Carrinho e checkout
 
-## Tecnologias
+- Adição, remoção e atualização da quantidade de produtos.
+- Cálculo automático dos valores e persistência do carrinho com `localStorage`.
+- Simulação de entrega ou retirada, com seleção de horário.
+- Validação de nome, telefone e endereço, conforme a modalidade escolhida.
+- Simulação de pagamento por Pix, cartão ou dinheiro, com cálculo de troco.
+- Mensagens de validação e confirmação demonstrativa.
 
-- **HTML5:** estrutura das páginas.
-- **CSS3:** identidade visual e layouts responsivos.
-- **JavaScript:** pesquisa, filtros, galeria, carrinho e checkout demonstrativo com validações.
-- **localStorage:** armazenamento temporário do carrinho no navegador, sem banco de dados.
-- **Git/GitHub:** versionamento e documentação.
-- **Trello:** planejamento e acompanhamento das tarefas.
-- **Vercel:** plataforma escolhida para publicação do site estático.
+O endereço é preenchido manualmente. Os dados pessoais inseridos no checkout não são persistidos pelo código da aplicação. O acesso ao iFood é independente do carrinho: os itens selecionados não são transferidos para a plataforma.
 
-Não há backend, cadastro de clientes, processamento de pagamento nem envio de pedidos reais nesta versão. O checkout é apenas uma simulação local.
+## Tecnologias e ferramentas
 
-## Organização dos arquivos
+| Tecnologia | Aplicação no projeto |
+| --- | --- |
+| HTML5 | Estruturação semântica das páginas |
+| CSS3 | Identidade visual, componentes e layouts responsivos |
+| JavaScript | Interatividade, catálogo, galeria, carrinho e validação de formulários |
+| Web Storage (localStorage) | Persistência local dos itens do carrinho |
+| Git e GitHub | Controle de versões e colaboração |
+| Trello | Planejamento, organização e acompanhamento das atividades |
+| Vercel | Hospedagem e publicação |
+| Lighthouse | Avaliação de desempenho, acessibilidade, boas práticas e SEO |
+
+A arquitetura é exclusivamente front-end, sem backend, banco de dados ou autenticação de clientes.
+
+## Qualidade e desempenho
+
+### Lighthouse — página inicial
+
+Resultados das auditorias de 24/10/2026:
+
+| Indicador | Mobile | Desktop |
+| --- | ---: | ---: |
+| Performance | **99** | **100** |
+| Acessibilidade | **96** | **96** |
+| Boas práticas | **96** | **96** |
+| SEO | **100** | **100** |
+
+[Auditoria mobile](docs/testes/lighthouse/home-lighthouse-mobile-2026-10-24.jpeg) · [Auditoria desktop](docs/testes/lighthouse/home-lighthouse-desktop-2026-10-24.jpeg)
+
+Durante o desenvolvimento, realizamos verificações de navegação, pesquisa e filtragem de produtos, gerenciamento do carrinho, validação de formulários, responsividade, navegação por teclado e página de erro. Os cenários avaliados e as verificações complementares estão organizados na [documentação de testes](docs/testes/checklist-ac2.md) e no [registro do checkout](docs/testes/checkout-simulado-ac2.md).
+
+## Estrutura do projeto
 
 ```text
 projeto-web-pastelaria-da-sogra/
@@ -56,6 +86,7 @@ projeto-web-pastelaria-da-sogra/
 ├── historia.html
 ├── galeria.html
 ├── contato.html
+├── 404.html
 ├── css/
 │   ├── style.css
 │   ├── galeria.css
@@ -69,29 +100,63 @@ projeto-web-pastelaria-da-sogra/
 │   └── checkout.js
 ├── assets/img/
 ├── docs/
+├── robots.txt
+├── sitemap.xml
+├── CHANGELOG.md
+├── CONTRIBUTING.md
 └── README.md
 ```
 
-A pasta `docs/` reúne o [relatório final AF (versão pública)](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf), protótipos e respectivas versões, referências visuais, curadoria da Galeria, benchmarking, testes e documentação de versionamento. Os wireframes de baixa fidelidade de Cardápio, Carrinho, Galeria e Contato foram registrados **retrospectivamente** a partir das páginas aprovadas, em versões desktop e mobile (PNG e SVG). Consulte os [protótipos](docs/prototipo/) e a [nota metodológica](docs/prototipo/LEIA-ME-WIREFRAMES-AC2.md).
+## Executar localmente
 
-## Como executar localmente
+1. Clone o repositório:
 
-1. Clone o repositório ou baixe os arquivos da branch `main`.
-2. Abra a pasta no **Visual Studio Code**.
-3. Inicie `index.html` usando um servidor local, como a extensão **Live Server**.
-4. Navegue entre as páginas e teste o cardápio e o carrinho.
+   ```bash
+   git clone https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra.git
+   cd projeto-web-pastelaria-da-sogra
+   ```
 
-Não é necessário executar `npm install`, configurar banco de dados ou executar uma etapa de compilação.
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Inicie um servidor local, como a extensão Live Server, e abra `index.html`.
 
-## Carrinho e checkout demonstrativos
+Não é necessário instalar dependências, configurar banco de dados ou executar uma etapa de compilação.
 
-Os produtos adicionados ficam salvos no navegador por `localStorage`. É possível aumentar ou diminuir quantidades, remover itens e visualizar o valor total. **Esses dados não são enviados à pastelaria** e não representam uma compra efetivada.
+## Documentação
 
-Na própria página `carrinho.html`, o formulário de finalização simula entrega ou retirada, escolha de horário e modalidade de pagamento. Campos são validados antes da confirmação fictícia. A versão atual da `main` valida nome, rua, número e bairro; quando a opção **Dinheiro** é selecionada, exige informar para quanto precisa de troco e apresenta o cálculo na confirmação demonstrativa. Não há recebimento de valores, agendamento ou envio de pedido. Os dados pessoais digitados no formulário não são persistidos pelo código do checkout.
+A documentação reúne as decisões de projeto, os materiais de design, as entregas acadêmicas e os registros do desenvolvimento.
 
-A opção de busca automática de endereços por CEP foi descartada; os campos de endereço são preenchidos manualmente.
+| Material | Conteúdo |
+| --- | --- |
+| [Relatório final — AF](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf) | Requisitos, fundamentação, arquitetura, desenvolvimento, testes e resultados (162 páginas, versão pública) |
+| [Apresentação — AC2](docs/apresentacao/AC2_Pastelaria_da_Sogra_Apresentacao_Final_Revisada.pptx) | Apresentação acadêmica de 27/10/2026 |
+| [Protótipos e wireframes](docs/prototipo/) | Evolução das interfaces desktop e mobile, incluindo [wireframes retrospectivos](docs/prototipo/LEIA-ME-WIREFRAMES-AC2.md) |
+| [Identidade visual](docs/identidade-visual/design-system.md) | Design system e padronização visual |
+| [Benchmarking](docs/benchmarking/) | Referências e análise de interfaces |
+| [Curadoria da galeria](docs/galeria/leia-me-curadoria.md) | Seleção e organização das fotografias |
+| [Testes e auditorias](docs/testes/) | Cenários de validação e resultados Lighthouse |
+| [Versionamento](docs/versionamento/semver-ac2.md) | Histórico de marcos e versionamento semântico |
+| [Encerramento acadêmico](docs/gestao/encerramento-academico.md) | Consolidação das entregas, retrospectiva e continuidade |
 
-O acesso ao **iFood** é independente do carrinho demonstrativo; os itens escolhidos neste site não são transferidos automaticamente para o iFood.
+## Gestão e versionamento
+
+Organizamos as atividades no [Trello](https://trello.com/b/rBHFUDul/projeto-web-design), utilizando backlog, listas de execução e checklists para acompanhar as entregas. O GitHub reúne o código-fonte, a documentação e o histórico de contribuições.
+
+| Versão | Marco |
+| --- | --- |
+| `v0.1.0` a `v0.6.0` (incluindo `v0.4.1`) | Marcos históricos de desenvolvimento |
+| [`v1.0.0`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.0) | Versão estável da AC2 |
+| [`v1.0.1`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.1) | Melhorias nas validações do checkout, cálculo de troco e documentação acadêmica |
+| `main` | Ajuste visual, integração dos comentários da página Contato e consolidação da documentação final |
+
+A evolução completa está disponível no [CHANGELOG](CHANGELOG.md) e no [histórico de commits](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/commits/main).
+
+## Evolução futura
+
+Com a conclusão da disciplina, encerramos o ciclo atual de desenvolvimento. Mantemos o código e a documentação disponíveis para futuras atividades acadêmicas.
+
+Entre as possibilidades de evolução estão a implementação de backend e banco de dados, autenticação, painel administrativo, sistema de pedidos e integração de pagamentos. Essas funcionalidades fazem parte do [roadmap futuro](docs/gestao/roadmap-futuro-versao-comercial.md), não do escopo atual.
+
+Para retomar o desenvolvimento, consulte as [orientações de contribuição](CONTRIBUTING.md).
 
 ## Equipe
 
@@ -99,40 +164,16 @@ O acesso ao **iFood** é independente do carrinho demonstrativo; os itens escolh
 - Davi de Oliveira Silva
 - Matheus Giachetti
 - Gabriel Martins Antunes
-- Gabriel Martins Antunes (segundo integrante homônimo)
+- Gabriel Martins Antunes
 
-Os dois integrantes chamados Gabriel Martins Antunes são pessoas distintas. Os registros acadêmicos de identificação devem ser mantidos na documentação institucional, não neste resumo público.
+*Os dois integrantes homônimos são pessoas distintas.*
 
-## Planejamento e entregas
-
-- **AC2 — apresentação:** 27/10/2026.
-- **AF — relatório final:** concluído e avaliado (nota 9/10, informada pela equipe). [Relatório final — versão pública (162 páginas)](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf). A data efetiva da entrega deve ser conferida no registro institucional. O original acadêmico permanece preservado separadamente.
-- **GitHub:** [repositório do projeto](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra).
-- **Trello:** [quadro de desenvolvimento](https://trello.com/b/rBHFUDul/projeto-web-design).
-- **Vercel:** [site publicado](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html), conectado ao repositório GitHub.
-
-**Situação da AC2 (24/10/2026):** seis páginas implementadas e site publicado na Vercel. **A equipe aprovou a versão acadêmica**, após testes manuais de navegação, carrinho/checkout, galeria, teclado, 404 e responsividade a 768 px. As sete tags históricas (`v0.1.0` a `v0.6.0`, incluindo `v0.4.1`) e a versão estável **[`v1.0.0`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.0)** foram publicadas e verificadas. A tag fixa o commit aprovado; atualizações documentais posteriores na `main` não alteram essa versão.
-
-**Lighthouse da Home — capturas registradas:**
-
-| Critério | Mobile | Desktop |
-| --- | ---: | ---: |
-| Performance | **99** | **100** |
-| Acessibilidade | **96** | **96** |
-| Boas práticas | **96** | **96** |
-| SEO | **100** | **100** |
-
-Evidências: [mobile](docs/testes/lighthouse/home-lighthouse-mobile-2026-10-24.jpeg) e [desktop](docs/testes/lighthouse/home-lighthouse-desktop-2026-10-24.jpeg). São medições da **Home**, e as notas podem variar entre execuções; não representam automaticamente as outras páginas. Testes abrangentes de acessibilidade e alguns links externos continuam documentados como verificações complementares. Consulte o [checklist da AC2](docs/testes/checklist-ac2.md) e o [versionamento SemVer](docs/versionamento/semver-ac2.md).
-
-## Versionamento e manutenção
-
-- [`v1.0.0`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.0): marco estável da AC2, commit `8c18e9a`.
-- [`v1.0.1`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.1): marco acadêmico publicado posteriormente, commit `c63c235`, com correções de checkout e apresentação aprovada. A homologação integrada completa pós-correções não está comprovada.
-- [`6b85a8c`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/commit/6b85a8c18015ca2beb0e4b4c64f5ac5e7c0b3fc2): estado da `main` anterior ao encerramento documental, com ajuste visual no botão Nossa História após a tag.
-- [PR #1](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/pull/1): comentários explicativos em `contato.html`, incorporados em 06/12/2026 sem alteração funcional identificada na revisão estática.
-
-As tags anteriores permanecem intactas. Não se presume que uma tag corresponda exatamente ao código exibido na avaliação final sem evidência do deploy utilizado. Consulte o [histórico de versões](CHANGELOG.md), as [orientações de retomada](CONTRIBUTING.md) e o [roadmap futuro](docs/gestao/roadmap-futuro-versao-comercial.md). Não há compromisso de manutenção ativa nem de implantação comercial.
+**Instituição:** Centro Universitário Facens  
+**Curso:** Engenharia da Computação  
+**Disciplina:** Web Design  
+**Orientador:** Deivison Takatu  
+**Ano:** 2026
 
 ## Uso acadêmico
 
-Projeto elaborado exclusivamente para fins educacionais. Marcas, imagens e referências pertencem aos respectivos titulares. Este repositório não representa um canal oficial de atendimento ou vendas da Pastelaria da Sogra.
+O projeto foi desenvolvido para fins educacionais. Marcas, fotografias e referências pertencem aos respectivos titulares. A aplicação não constitui um canal oficial de vendas da Pastelaria da Sogra.
