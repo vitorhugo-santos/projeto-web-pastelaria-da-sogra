@@ -17,7 +17,7 @@ Projeto coletivo de cinco estudantes da Facens, na disciplina de Web Design. Res
 
 As notas são resultados acadêmicos relatados pela equipe, não certificação de homologação técnica ou comercial.
 
-[Site demonstrativo na Vercel](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html) · [Planejamento no Trello](https://trello.com/b/rBHFUDul/projeto-web-design) · [Registro de encerramento](docs/gestao/encerramento-academico.md)
+[Site demonstrativo na Vercel](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html) · [Planejamento no Trello](https://trello.com/b/rBHFUDul/projeto-web-design) · [Registro de encerramento](docs/gestao/encerramento-academico.md) · [Relatório final AF (PDF)](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf)
 
 ## Páginas e funcionalidades
 
@@ -72,7 +72,7 @@ projeto-web-pastelaria-da-sogra/
 └── README.md
 ```
 
-A pasta `docs/` reúne protótipos e respectivas versões, referências visuais, curadoria da Galeria, benchmarking, testes e documentação de versionamento. Os wireframes de baixa fidelidade de Cardápio, Carrinho, Galeria e Contato foram registrados **retrospectivamente** a partir das páginas aprovadas, em versões desktop e mobile (PNG e SVG). Consulte os [protótipos](docs/prototipo/) e a [nota metodológica](docs/prototipo/LEIA-ME-WIREFRAMES-AC2.md).
+A pasta `docs/` reúne o [relatório final AF (versão pública)](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf), protótipos e respectivas versões, referências visuais, curadoria da Galeria, benchmarking, testes e documentação de versionamento. Os wireframes de baixa fidelidade de Cardápio, Carrinho, Galeria e Contato foram registrados **retrospectivamente** a partir das páginas aprovadas, em versões desktop e mobile (PNG e SVG). Consulte os [protótipos](docs/prototipo/) e a [nota metodológica](docs/prototipo/LEIA-ME-WIREFRAMES-AC2.md).
 
 ## Como executar localmente
 
@@ -106,7 +106,7 @@ Os dois integrantes chamados Gabriel Martins Antunes são pessoas distintas. Os 
 ## Planejamento e entregas
 
 - **AC2 — apresentação:** 27/10/2026.
-- **AF — relatório final:** concluído e avaliado (nota 9/10, informada pela equipe). A data efetiva da entrega deve ser conferida no registro institucional.
+- **AF — relatório final:** concluído e avaliado (nota 9/10, informada pela equipe). [Relatório final — versão pública (162 páginas)](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf). A data efetiva da entrega deve ser conferida no registro institucional. O original acadêmico permanece preservado separadamente.
 - **GitHub:** [repositório do projeto](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra).
 - **Trello:** [quadro de desenvolvimento](https://trello.com/b/rBHFUDul/projeto-web-design).
 - **Vercel:** [site publicado](https://projeto-web-pastelaria-da-sogra.vercel.app/index.html), conectado ao repositório GitHub.

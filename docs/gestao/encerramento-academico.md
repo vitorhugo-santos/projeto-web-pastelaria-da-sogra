@@ -11,7 +11,7 @@
 | Apresentação e mostra do projeto | Nota 10/10 |
 | Relatório final (AF) | Nota 9/10 |
 
-O registro não substitui o boletim institucional. A data exata da entrega AF e o arquivo final avaliado ainda devem ser conferidos antes de publicação. O relatório final não foi localizado na árvore Git consultada.
+O registro não substitui o boletim institucional. A data exata da entrega AF permanece a conferir no registro institucional. Em 06/12/2026, o integrante forneceu o PDF identificado como relatório final avaliado; uma cópia de 162 páginas com os registros acadêmicos numéricos removidos foi publicada em `docs/relatorio/`. A identidade binária da cópia preparada e do arquivo no GitHub foi conferida pelo SHA do blob Git. O original permanece preservado separadamente.
 
 ## Escopo entregue
 
@@ -25,10 +25,14 @@ Website acadêmico estático com seis páginas principais, catálogo demonstrati
 | `v1.0.1` | `c63c2353b2995512c517c74a507fda9c1c182c29` |
 | `main` antes do encerramento | `6b85a8c18015ca2beb0e4b4c64f5ac5e7c0b3fc2` |
 | Integração PR #1 | `59ffabcd710bc19338f6851aed30f42fdf5c1492` |
+| Encerramento documental | `08559aae5e2be2bd9b3137faa072492f7761eb35` |
+| Publicação do relatório AF | `93f0c3f613d5045c52310ef15dddcdead181e6af` |
 
 A comparação entre `v1.0.1` e a `main` anterior ao encerramento mostrou exclusivamente a atualização do registro SemVer e o ajuste CSS do botão Nossa História. A PR #1 foi integrada preservando a autoria de Matheus Giachetti; a comparação estática confirmou igualdade do HTML após remover comentários e linhas em branco. Nenhum teste funcional novo é alegado. Nenhuma tag foi movida. Não foi confirmada a correspondência exata entre esses commits e o deploy exibido na avaliação final.
 
 ## Evidências e documentos
+
+- [Relatório final AF — versão pública](../relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf) e [nota de preservação](../relatorio/README.md).
 
 - [Apresentação AC2](../apresentacao/AC2_Pastelaria_da_Sogra_Apresentacao_Final_Revisada.pptx)
 - [Checklist de testes](../testes/checklist-ac2.md)
@@ -43,7 +47,7 @@ O quadro Trello continha 29 cartões em Done, 13 cartões AF ainda em Sprint Bac
 
 ## Pendências de preservação e eventual retomada
 
-- Conferir arquivo final AF, data institucional e autorização antes de publicar versão sem informações pessoais desnecessárias.
+- Confirmar a data institucional da entrega AF e conservar o original. A cópia pública já foi publicada; confirmar e registrar as autorizações de divulgação coletiva, marca e imagens caso ainda não estejam documentadas.
 - Confirmar commit/deploy efetivamente apresentado e estado atual da Vercel; não criar tag ou release final com associação não verificada.
 - Executar testes integrados de checkout e demais verificações pendentes em caso de retomada; preservar as evidências históricas sem transformá-las em testes novos.
 - Revisar exposição de RAs e demais dados pessoais nos documentos históricos e autorização de uso de marca e imagens. A retirada dos RAs do README atual não os elimina do histórico Git nem de outros arquivos.

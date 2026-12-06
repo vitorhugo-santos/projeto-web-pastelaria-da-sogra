@@ -5,6 +5,7 @@ Registro retrospectivo, consolidado em 06/12/2026 a partir do [versionamento exi
 ## Não versionado — encerramento acadêmico (06/12/2026)
 
 - Consolidação documental do ciclo concluído e registro das notas informadas pela equipe.
+- Publicação do [relatório final AF — versão pública](docs/relatorio/AF_Pastelaria_da_Sogra_versao_publica.pdf) em commit `93f0c3f`, com 162 páginas e remoção dos registros acadêmicos numéricos; original preservado separadamente.
 - Correção de divergências documentais sobre a tag `v1.0.1`.
 - Integração da [PR #1](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/pull/1): comentários explicativos da página Contato, autoria preservada.
 - Alterações anteriores à consolidação, posteriores a `v1.0.1`: registro da tag (`fcbb0c6`) e padronização visual do botão Nossa História (`6b85a8c`).
