@@ -146,7 +146,7 @@ Organizamos as atividades no [Trello](https://trello.com/b/rBHFUDul/projeto-web-
 | `v0.1.0` a `v0.6.0` (incluindo `v0.4.1`) | Marcos históricos de desenvolvimento |
 | [`v1.0.0`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.0) | Versão estável da AC2 |
 | [`v1.0.1`](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/tree/v1.0.1) | Melhorias nas validações do checkout, cálculo de troco e documentação acadêmica |
-| `main` | Ajuste visual, integração dos comentários da página Contato e consolidação da documentação final |
+| `v1.0.2` | Encerramento acadêmico, ajuste visual, comentários da página Contato e documentação final |
 
 A evolução completa está disponível no [CHANGELOG](CHANGELOG.md) e no [histórico de commits](https://github.com/vitorhugo-santos/projeto-web-pastelaria-da-sogra/commits/main).
 

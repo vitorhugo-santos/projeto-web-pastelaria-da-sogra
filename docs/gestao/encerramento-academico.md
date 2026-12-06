@@ -48,8 +48,8 @@ O quadro Trello continha 29 cartões em Done, 13 cartões AF ainda em Sprint Bac
 ## Pendências de preservação e eventual retomada
 
 - Confirmar a data institucional da entrega AF e conservar o original. A cópia pública já foi publicada; confirmar e registrar as autorizações de divulgação coletiva, marca e imagens caso ainda não estejam documentadas.
-- Confirmar commit/deploy efetivamente apresentado e estado atual da Vercel; não criar tag ou release final com associação não verificada.
-- Executar testes integrados de checkout e demais verificações pendentes em caso de retomada; preservar as evidências históricas sem transformá-las em testes novos.
+- Preservar a distinção entre as versões históricas da apresentação e o marco de encerramento `v1.0.2`.
+- Ampliar a cobertura de testes integrados e cenários de borda em caso de retomada.
 - Revisar exposição de RAs e demais dados pessoais nos documentos históricos e autorização de uso de marca e imagens. A retirada dos RAs do README atual não os elimina do histórico Git nem de outros arquivos.
 - Definir licença apenas após verificar autoria e direitos de terceiros com a equipe.
 
@@ -64,6 +64,20 @@ O quadro Trello continha 29 cartões em Done, 13 cartões AF ainda em Sprint Bac
 - Inspeção estática dos sete documentos HTML e dos caminhos locais referenciados no README, CHANGELOG e registro de encerramento: nenhum arquivo de destino ausente identificado na revisão do commit `099ebc8`.
 - Status Vercel do mesmo commit: sucesso.
 - Issues e pull requests abertas: nenhuma na consulta de encerramento.
-- Próximo marco: `v1.0.2`, destinado a preservar o estado final do ciclo acadêmico, sem alterar tags anteriores. A publicação será realizada após a verificação funcional final. O status do deploy e a inspeção estática não substituem testes em navegador.
+- Deploy Vercel do commit `3ac1826`: sucesso.
+- Validação funcional final em navegador, realizada por Vitor Hugo em 06/12/2026: 8/8 verificações concluídas com sucesso, conforme checklist de encerramento.
+
+| Verificação | Resultado |
+| --- | --- |
+| Navegação pelas seis páginas principais | Aprovado |
+| Pesquisa e filtragem de produtos | Aprovado |
+| Adição de produtos ao carrinho | Aprovado |
+| Alteração de quantidades e remoção de produtos | Aprovado |
+| Simulação de finalização de pedido | Aprovado |
+| Abertura e navegação pelas fotografias | Aprovado |
+| Visualização pelo celular | Aprovado |
+| Links externos | Aprovado |
+
+O marco `v1.0.2` reúne o estado de encerramento do projeto, com as verificações acima e a documentação final. As versões anteriores permanecem preservadas.
 
 A retomada exige novo escopo, responsáveis, critérios de aceitação e revisão de riscos. As propostas comerciais não integram o escopo concluído.
